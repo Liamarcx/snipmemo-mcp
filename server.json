@@ -1,0 +1,44 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.snipmemo/transcript-mcp",
+  "title": "Snipmemo Video Transcript MCP",
+  "description": "Extract timestamped transcripts, SRT/VTT subtitles, and hook teardowns from public TikTok, Instagram, Facebook, and YouTube URLs.",
+  "version": "1.0.0",
+  "websiteUrl": "https://snipmemo.com/api-docs",
+  "repository": {
+    "url": "https://github.com/Liamarcx/snipmemo-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://snipmemo.com/api/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer API key (format: 'Bearer sk_...') created at https://snipmemo.com/settings/apikeys on any paid pass, pack, or subscription.",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ],
+  "tools": [
+    {
+      "name": "extract_video_transcript",
+      "description": "Submit a public TikTok, Instagram, Facebook or YouTube URL and receive plain text, clickable timestamps, SRT, WebVTT, and timed segments."
+    },
+    {
+      "name": "get_transcript_job",
+      "description": "Resume or read a pending transcript extraction job by jobId without starting a duplicate extraction."
+    },
+    {
+      "name": "analyze_video_hook",
+      "description": "Analyze a completed transcript's opening 3-second hook and pacing beats, or generate three original script rewrites."
+    },
+    {
+      "name": "get_account_quota",
+      "description": "Check paid plan eligibility, remaining clips, AI speech seconds, AI actions, and active grants."
+    }
+  ]
+}
