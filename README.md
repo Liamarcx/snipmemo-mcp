@@ -1,5 +1,7 @@
 # Snipmemo Remote MCP Server
 
+[![Liamarcx/snipmemo-mcp MCP server](https://glama.ai/mcp/servers/Liamarcx/snipmemo-mcp/badges/score.svg)](https://glama.ai/mcp/servers/Liamarcx/snipmemo-mcp)
+
 Extract timestamped transcripts, SRT/WebVTT subtitles, opening hook breakdowns, and three-angle script rewrites from public **TikTok**, **Instagram**, **Facebook**, and **YouTube** videos directly inside Claude Desktop, Cursor, Claude Code, VS Code, or any Model Context Protocol (MCP) client.
 
 - **Remote MCP Endpoint**: `https://snipmemo.com/api/mcp`
@@ -200,11 +202,20 @@ Run a structured opening hook teardown or generate three distinct rewritten scri
 
 ---
 
+## Directory Listing & Inspector
+
+Browse `Liamarcx/snipmemo-mcp` on [Glama MCP Servers](https://glama.ai/mcp/servers/Liamarcx/snipmemo-mcp) to:
+- Inspect the server's 4 exposed MCP tools, parameter schemas, and quality score
+- Test the live `https://snipmemo.com/api/mcp` endpoint online using [Glama MCP Inspector](https://glama.ai/mcp/inspector)
+
+---
+
 ## Links
 
 - Web App: [TikTok Transcript Generator — Snipmemo](https://snipmemo.com/)
 - Developer Docs & REST v1 Reference: [https://snipmemo.com/api-docs](https://snipmemo.com/api-docs)
 - Plans & One-Time Passes: [https://snipmemo.com/pricing](https://snipmemo.com/pricing)
+- Glama MCP Server Listing: [https://glama.ai/mcp/servers/Liamarcx/snipmemo-mcp](https://glama.ai/mcp/servers/Liamarcx/snipmemo-mcp)
 
 ## License
 
